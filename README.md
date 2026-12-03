@@ -1,9 +1,9 @@
 # automated-meetup-rsvp
 Automated Meetup RSVP
 
-This Python script calculates the time until registration for an event opens, waits until exactly 10 seconds past that time, clicks the attend button, and answers any required questions with "Yes".
+This Python script calculates the time until registration for a Meetup.com event opens, waits until exactly 10 seconds past that time, clicks the attend button, and answers any required questions with "Yes".
 
-To automate Meetup RSVPs without the API (which requires a premium subscription), we use Playwright for browser automation. This approach uses a persistent browser context to keep you logged in, waits for the exact registration time, and handles the UI interactions to secure your spot.
+To automate Meetup RSVPs without the API (which requires a Meetup+ premium subscription), we use Playwright for browser automation. This approach uses a persistent browser context to keep you logged in, waits for the exact registration time, and handles the UI interactions to secure your spot.
 
 **Prerequisites**
 
