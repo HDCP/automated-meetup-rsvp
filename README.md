@@ -6,6 +6,7 @@ This Python script calculates the time until registration for an event opens, wa
 To automate Meetup RSVPs without the API (which requires a premium subscription), we use Playwright for browser automation. This approach uses a persistent browser context to keep you logged in, waits for the exact registration time, and handles the UI interactions to secure your spot.
 
 **Prerequisites**
+
 Install Playwright and its browser binaries:
 
 ```bash
