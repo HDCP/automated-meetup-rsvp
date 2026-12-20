@@ -7,8 +7,9 @@ To automate Meetup RSVPs without the API (which requires a Meetup+ premium subsc
 
 **Prerequisites**
 
-Python 3+
-Install Playwright and its browser binaries:
+1. A MeetUp Account
+2. Python 3+
+3. Install Playwright and its browser binaries:
 
 ```bash
 pip install playwright
